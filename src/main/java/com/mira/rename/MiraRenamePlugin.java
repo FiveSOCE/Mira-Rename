@@ -24,7 +24,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import java.lang.reflect.Method;
 import java.util.*;
 
-public final class MiraRenamePlugin extends JavaPlugin implements Listener, CommandExecutor, TabCompleter {
+public class MiraRenamePlugin extends JavaPlugin implements Listener, CommandExecutor, TabCompleter {
     private static final LegacyComponentSerializer LEGACY = LegacyComponentSerializer.legacyAmpersand();
     private static final PlainTextComponentSerializer PLAIN = PlainTextComponentSerializer.plainText();
 
@@ -41,12 +41,12 @@ public final class MiraRenamePlugin extends JavaPlugin implements Listener, Comm
         nameKey = new NamespacedKey(this, "prepared_name");
 
         getServer().getPluginManager().registerEvents(this, this);
-        PluginCommand command = getCommand("mirarename");
+        PluginCommand command = getCommand("valkyriarename");
         if (command != null) {
             command.setExecutor(this);
             command.setTabCompleter(this);
         }
-        getLogger().info("MiraRename v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("ValkyriaRename v" + getPluginMeta().getVersion() + " enabled.");
     }
 
     public ItemStack createTag() {
@@ -73,7 +73,7 @@ public final class MiraRenamePlugin extends JavaPlugin implements Listener, Comm
         if (!isTag(item)) return;
 
         event.setCancelled(true);
-        if (!player.hasPermission("mirarename.use")) {
+        if (!player.hasPermission("valkyriarename.use")) {
             msg(player, "messages.no-permission", "&cYou cannot use item name tags.");
             return;
         }
@@ -230,7 +230,7 @@ public final class MiraRenamePlugin extends JavaPlugin implements Listener, Comm
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
         if (args.length < 2 || !args[0].equalsIgnoreCase("give")) {
-            sender.sendMessage(c("&7Usage: /mirarename give <player> [amount]"));
+            sender.sendMessage(c("&7Usage: /valkyriarename give <player> [amount]"));
             return true;
         }
         Player target = Bukkit.getPlayerExact(args[1]);

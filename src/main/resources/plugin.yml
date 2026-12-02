@@ -1,20 +1,21 @@
-name: MiraRename
+name: ValkyriaRename
+provides: [MiraRename]
 version: 0.1.2
-main: com.mira.rename.MiraRenamePlugin
+main: com.valkyria.rename.ValkyriaRenamePlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Two-stage item renaming tags for Mira.
+description: Two-stage item renaming tags for Valkyria.
 softdepend: [MiraItems]
 
 commands:
-  mirarename:
-    description: MiraRename administration.
-    usage: /mirarename give <player> [amount]
-    aliases: [mrename]
-    permission: mirarename.admin
+  valkyriarename:
+    description: ValkyriaRename administration.
+    usage: /valkyriarename give <player> [amount]
+    aliases: [mrename, mirarename, vrename]
+    permission: valkyriarename.admin
 
 permissions:
-  mirarename.admin:
+  valkyriarename.admin:
     default: op
-  mirarename.use:
+  valkyriarename.use:
     default: true

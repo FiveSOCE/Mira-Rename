@@ -1,4 +1,4 @@
-# MiraRename
+# ValkyriaRename
 
 Two-stage item renaming tags for Mira.
 
@@ -6,14 +6,14 @@ Two-stage item renaming tags for Mira.
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraRename_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Rename/releases/download/dev-1.18.2/MiraRename_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Rename/releases) |
+| **Paper 1.18.2** | 17 | `MiraRename_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Rename/releases/download/dev-1.18.2/MiraRename_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRename_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Rename/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Rename/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Rename) · [All releases](https://github.com/FiveSOCE/Mira-Rename/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Rename/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Rename) · [All releases](https://github.com/FiveSOCE/Valkyria-Rename/releases)
 
 ## v0.1.1 fixes
 
@@ -33,7 +33,7 @@ MiraRename adds consumable two-stage item name tags to the Mira Paper server sui
 
 ## How it works
 
-1. Give a player an Item Name Tag with `/mirarename give <player> [amount]`.
+1. Give a player an Item Name Tag with `/valkyriarename give <player> [amount]`.
 2. The player right-clicks the tag in the air or on a block.
 3. MiraRename privately captures their next chat message as the requested item name. The message is not broadcast.
 4. Legacy ampersand color/format codes are supported in the entered name, including `&0-&9`, `&a-&f`, `&k-&o` and `&r`.
@@ -51,15 +51,15 @@ When MiraItems is installed, MiraRename calls MiraItems' identity-preserving ren
 
 | Command | Permission | What it does |
 | --- | --- | --- |
-| `/mirarename give <player> [amount]` | `mirarename.admin` | Gives one or more Item Name Tags. |
-| `/mrename give <player> [amount]` | `mirarename.admin` | Alias. |
+| `/valkyriarename give <player> [amount]` | `valkyriarename.admin` | Gives one or more Item Name Tags. |
+| `/mrename give <player> [amount]` | `valkyriarename.admin` | Alias. |
 
 ## Permissions
 
 | Permission | Default | What it does |
 | --- | --- | --- |
-| `mirarename.admin` | OP | Administrative tag issuance. |
-| `mirarename.use` | Everyone | Allows a player to prepare and apply Item Name Tags. |
+| `valkyriarename.admin` | OP | Administrative tag issuance. |
+| `valkyriarename.use` | Everyone | Allows a player to prepare and apply Item Name Tags. |
 
 ## Configuration
 
@@ -80,3 +80,7 @@ When MiraItems is installed, MiraRename calls MiraItems' identity-preserving ren
 - **Required:** No mandatory plugin dependencies declared; matching Paper version and Java runtime.
 - **Optional integrations:** MiraItems.
 - Back up plugin data, remove old JARs, and restart after installing the appropriate release.
+
+## Modern metadata
+
+New tags use `valkyriarename:rename_tag`, `valkyriarename:token_id` and `valkyriarename:prepared_name`. No old item conversion or data import. The existing MiraItems Java bridge remains until the coordinated integration cleanup.
