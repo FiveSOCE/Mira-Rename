@@ -7,9 +7,9 @@ Two-stage item renaming tags for Mira.
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraRename_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Rename/releases/download/dev-1.18.2/MiraRename_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRename_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Rename/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRename_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Rename/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaRename_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46897740079](https://github.com/FiveSOCE/Valkyria-Rename/actions/runs/46897740079)), source `2dc41f20fe44de41fc77a5bf1b470ad20216633f`. Published JAR SHA-256: `36c08cf7c7eda318dcfcdb40f729e1c81a74b25f58d1806fe77b950251fb9b44`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
